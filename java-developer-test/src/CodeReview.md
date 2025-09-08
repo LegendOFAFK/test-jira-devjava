@@ -15,6 +15,6 @@
 
 ## UI/UX Fixes
   - Кнопка "Assign to User" стала `aui-button-primary`.
-  - Кнопка перенесена направо (`text-align: right` / `aui-buttons`).
+  - Кнопка перенесена направо (`text-align: right`/`aui-buttons`).
 
 
