@@ -1,0 +1,5 @@
+<div class="aui-buttons" style="text-align: right;">
+    <button id="tl-test-button" class="aui-button aui-button-primary" title="Open dialog">
+        ${i18n:tl.button.open}
+    </button>
+</div>
